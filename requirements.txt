@@ -1,0 +1,13 @@
+# DepthFix3D - Inference Dependencies
+torch>=2.0.0
+torchvision>=0.15.0
+diffusers>=0.25.0
+transformers>=4.35.0
+peft>=0.7.0
+einops>=0.7.0
+xformers>=0.0.22
+imageio[ffmpeg]
+huggingface-hub>=0.20.0
+Pillow>=10.0.0
+numpy<2.0.0
+tqdm
